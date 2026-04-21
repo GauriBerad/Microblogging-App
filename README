@@ -1,0 +1,112 @@
+# Microblogging App (PHP + MongoDB)
+
+A simple microblogging web application built using PHP and MongoDB.  
+Users can register, log in, follow others, and share short posts in a timeline-based feed.
+
+---
+
+## 🚀 Features
+
+- User Authentication (Login & Register)
+- Create Posts (Tweets)
+- Timeline Feed (from followed users)
+- User Profiles
+- Follow / Following System
+- Followers, Following & Tweet Count
+- Clean UI using Bootstrap
+
+---
+
+## 🛠️ Tech Stack
+
+- Frontend: HTML, Bootstrap  
+- Backend: PHP  
+- Database: MongoDB  
+- Dependency Manager: Composer  
+
+---
+
+## 📂 Project Structure
+
+/project-root  
+│── index.php (Login Page)  
+│── register.php (Registration Page)  
+│── home.php (Timeline / Feed)  
+│── profile.php (User Profile)  
+│── userlist.php (List of Users)  
+│── follow.php (Follow Logic)  
+│── create_tweet.php (Create Tweet)  
+│── logout.php (Logout)  
+│── header.php (Navbar)  
+│── dbconnect.php (MongoDB Connection)  
+│── composer.json  
+│── vendor/ (ignored in git)  
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository  
+git clone https://github.com/YOUR_USERNAME/microblogging-app-php-mongodb.git  
+cd microblogging-app-php-mongodb  
+
+2. Install dependencies  
+composer install  
+
+3. Start MongoDB  
+mongod  
+
+4. Run the project  
+- Place project inside htdocs (XAMPP)  
+- Start Apache  
+- Open browser:  
+http://localhost/your-folder-name  
+
+---
+
+## 🗄️ Database
+
+Database: twitterdb  
+
+Collections used:  
+- users  
+- tweets  
+- following  
+
+---
+
+## 👨‍💻 Usage
+
+1. Register a new account  
+2. Login  
+3. Follow other users  
+4. Post tweets  
+5. View timeline and profiles  
+
+---
+
+## 📸 Future Improvements
+
+- Like / Unlike posts  
+- Comments system  
+- Search users  
+- Password hashing (security)  
+- Deployment  
+
+---
+
+## 🤝 Contributing
+
+This is a learning project. Suggestions and improvements are welcome.
+
+---
+
+## 📄 Author
+
+Gauri Berad
+
+---
+
+## ⭐ Acknowledgement
+
+Inspired by modern social media platforms and built for learning and practice.
